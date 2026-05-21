@@ -1,6 +1,6 @@
-# GUSTAVO DA SILVA 😎
+# GUSTAVO DA SILVA
 
-🎯 Desenvolvedor Full Stack em formação | Apaixonado por transformar ideias em código funcional. </br>
+🎯 Desenvolvedor Full Stack </br>
 Tenho direcionado meus estudos para desenvolvimento *Back-End*, *arquitetura* de projetos e *boas práticas* de desenvolvimento.
 
 ---
@@ -9,8 +9,7 @@ Tenho direcionado meus estudos para desenvolvimento *Back-End*, *arquitetura* de
 
 - 💻 Desenvolvedor em formação e Autodidata. 
 - 📌 Apaixonado por software e resolução de problemas.  
-- 🤖 Explorando o universo da Inteligência Artificial e suas aplicações práticas.  
-- 🚀 Construindo projetos reais e aprendendo com eles.
+- 🤖 Explorando o universo de Engenharia de Dados e Inteligência Artificial.
 
 ---
 
