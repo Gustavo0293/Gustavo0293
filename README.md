@@ -1,16 +1,6 @@
 # GUSTAVO DA SILVA
 
-🎯 Desenvolvedor Full Stack </br>
-Tenho direcionado meus estudos para desenvolvimento *Back-End*, *arquitetura* de projetos e *boas práticas* de desenvolvimento.
-
----
-
-## Sobre mim 💁🏽‍♂️
-
-- 💻 Desenvolvedor em formação e Autodidata. 
-- 📌 Apaixonado por software e resolução de problemas.  
-- 🤖 Explorando o universo de Engenharia de Dados e Inteligência Artificial.
-
+🎯 Software Engeneering & Data Engeneering </br> 
 ---
 
 ## Tecnologias e Ferramentas 👨🏽‍💻
@@ -25,7 +15,7 @@ Tenho direcionado meus estudos para desenvolvimento *Back-End*, *arquitetura* de
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40"/>
 </p>
 
-### 🚀 Frameworks e bibliotecas
+### 🚀 Libraries & Frameworks
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" width="40"/>
@@ -33,7 +23,7 @@ Tenho direcionado meus estudos para desenvolvimento *Back-End*, *arquitetura* de
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40"/>
 </p>
 
-### 🛠 Ferramentas de desenvolvimento
+### Developing tools
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40"/>
@@ -43,7 +33,7 @@ Tenho direcionado meus estudos para desenvolvimento *Back-End*, *arquitetura* de
 
 ---
 
-### 🚀 Vamos nos conectar!
+### Let's connect!
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gustinhosilva21@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-da-silva-dev)
